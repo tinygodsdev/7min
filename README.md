@@ -29,11 +29,8 @@ make check
 make build
 ```
 
-The production preview uses Railway's `PORT` environment variable:
-
-```sh
-npm start
-```
+Railway serves the build as a static website. A `start` script in
+`package.json` would turn it into a server deployment, so don't add one.
 
 The landing page is available at `/`, the workout at `/app`, and the privacy
 policy at `/privacy`.
